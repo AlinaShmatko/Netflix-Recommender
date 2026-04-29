@@ -1,0 +1,13 @@
+gensim
+nltk
+numpy==1.26.4
+pandas
+scikit-learn
+scipy
+sentence-transformers
+torch
+tqdm
+matplotlib
+seaborn
+plotly
+wordcloud
